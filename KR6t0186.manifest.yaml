@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0186/v1
+canonical_location: https://kanripo.org/bkk/KR6t0186/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0186_001.yaml, hash: 'sha256:84a51dc2ae463d1dc1e5536a7b3892d0ea1ba473fb6789811938ad49d99bb9ee'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0186_001.markers.yaml, hash: 'sha256:98743bd7300e339e223ed8f44cc5ae575e3e5f5ab189759c8a376c0e3c048d0e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2128
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0186_T_001-0220a04.h.1
+    span:
+    - body
+    - 0
+    - 2128
+  label: 事相料簡
+  type: section
+  level: 2
+metadata:
+  title: 事相料簡
+  identifiers:
+    krp: KR6t0186
+    canon: T
+    vol: '78'
+    'no': '2480'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0186.xml
+  edition:
+    short: bkk
+hash: sha256:6ffee77ddea7f477cf83c30c56b0c001f8d630876426e25e4a07fd75289ebcfa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

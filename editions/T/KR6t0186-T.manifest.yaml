@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0186/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0186/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0186_001-T.yaml, hash: 'sha256:28dda9fa0ea12b5d158d3c7a89060c238d2db85255c68c81b23f886d9ad5628c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0186_001-T.markers.yaml, hash: 'sha256:7c0854f77fb21eac2298cc66ccce529ddd333850111abc1a2cc7a8af5fc50b31'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2128
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0186_T_001-0220a04.h.1
+    span:
+    - body
+    - 0
+    - 2128
+  label: 事相料簡
+  type: section
+  level: 2
+metadata:
+  title: 事相料簡
+  identifiers:
+    krp: KR6t0186
+    canon: T
+    vol: '78'
+    'no': '2480'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0186.xml
+  edition:
+    short: T
+hash: sha256:5c776d19020a14251ecfc38b564c842df68a1797d111f7081b0e8f7387ba74b5
